@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azarado Destroyers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>?? Azarado Destroyers</h1>
+        <p>Baixe suas apostilas e materiais escolares aqui!</p>
+    </header>
+
+    <main>
+        <!-- Exemplo de categoria -->
+        <section>
+            <h2>6º Ano</h2>
+            <ul>
+                <li><a href="LINK-DO-PDF1" target="_blank">Ciências - Volume 1</a></li>
+                <li><a href="LINK-DO-PDF2" target="_blank">Língua Portuguesa - Volume 1</a></li>
+                <li><a href="LINK-DO-PDF3" target="_blank">Matemática - Volume 1</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7º Ano</h2>
+            <ul>
+                <li><a href="LINK-DO-PDF4" target="_blank">História - Volume 1</a></li>
+                <li><a href="LINK-DO-PDF5" target="_blank">Geografia - Volume 1</a></li>
+            </ul>
+        </section>
+
+        <!-- Você pode copiar e colar sections para mais séries -->
+    </main>
+
+    <footer>
+        <p>© 2025 Azarado Destroyers | Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #00ff88;
+    margin: 0;
+}
+
+header p {
+    color: #ccc;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+section {
+    background: #2a2a2a;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #00ff88;
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+ul li a {
+    color: #00aaff;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ccc;
+}
